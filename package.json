@@ -1,0 +1,26 @@
+{
+  "name": "yare",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": ["packages/*", "examples/*"],
+  "scripts": {
+    "build": "bun run --filter '@yare/*' build",
+    "typecheck": "bun run --filter '*' typecheck",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "example:basic": "bun run --filter basic-example start",
+    "example:checkout": "bun run --filter checkout-example start",
+    "example:resume": "bun run --filter resume-example start",
+    "example:gate": "bun run --filter gate-example start",
+    "example:cancel": "bun run --filter cancel-example start",
+    "example:reconnect": "bun run --filter reconnect-example start",
+    "example:durable": "bun run --filter durable-example start",
+    "example:durable-gate": "bun run --filter durable-gate-example start"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@types/bun": "^1.3.14",
+    "typescript": "^5.7.3"
+  }
+}

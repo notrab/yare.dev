@@ -1,0 +1,16 @@
+{
+  "name": "reconnect-example",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@yare/client": "workspace:*",
+    "@yare/core": "workspace:*",
+    "@yare/server": "workspace:*",
+    "zod": "^4.4.3"
+  }
+}
